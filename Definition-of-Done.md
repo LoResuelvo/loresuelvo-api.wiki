@@ -1,5 +1,3 @@
-# Definition of Done
-
 A functionality is Done when:
 * It is deployed in the Test environment.
 * All scenarios agreed upon with the Product Owner (PO) function correctly.
