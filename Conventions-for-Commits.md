@@ -14,5 +14,5 @@ The types to be used are:
 * docs - used for changes to documentation, comments, or API descriptions.
 * build - used for changes that impact the build process or production dependencies, including tools and configurations necessary for application deployment or runtime.
 * ci - used for changes to CI/CD configurations or workflows.
-* chore - used for administrative or supportive tasks that do not impact production code (moving files, floders, etc)
+* chore - used for administrative or supportive tasks that do not impact production code (moving files, folders, etc)
 * revert - used to roll back a previous commit.
